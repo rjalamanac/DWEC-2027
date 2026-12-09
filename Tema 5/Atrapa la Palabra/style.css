@@ -1,0 +1,21 @@
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 2em;
+}
+
+main {
+  min-height: 80vh;
+}
+
+footer {
+  min-height: 18vh;
+}
+input {
+  width: 80vw;
+}
+span {
+  position: absolute;
+}
